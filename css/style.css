@@ -1,0 +1,169 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+
+
+*{
+    box-sizing: border-box;
+}
+body{
+   background-color: #272B30;
+   font-family: "Comic Relief", system-ui;
+}
+/*spinner*/
+#loading{
+    position: fixed;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #272B30;
+    z-index: 9999;
+}
+.spinner{
+    width: 60px;
+    height: 60px;
+    border: 5px solid #ccc;
+    border-top-color: #f56411;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+@keyframes spin{
+    to{
+        transform: rotate(360deg);
+    }
+}
+/*end spinner*/
+/*start back ground*/
+.backgroundimg{
+    height: 35vh;
+    object-fit: cover;
+}
+/*end back ground*/
+.mynav{
+    background-color: #3A497B !important;
+    border-radius: 25px !important;
+    box-shadow: 0 0 10px rgb(0 0 0 / 0.7);
+    width: 90%;
+    padding: 10px;
+}
+.color{
+    color: #0099CC;
+}
+.fs-14{
+    font-size: 14px;
+}
+.fs-21{
+    font-size: 21px;
+}
+.box p {
+    height: 60px;
+    overflow: hidden;
+    text-overflow: ellipsis;/*حط ...لو الكلام زياده */
+    display: -webkit-box;/*صندوق للكلام*/
+  -webkit-line-clamp: 3; /* عدد الأسطر */
+  -webkit-box-orient: vertical;/*اتجاه الكتابه */
+  font-size: 14px;
+  font-weight: 400;
+  color: #fff;
+  margin: 10px;
+  line-height: 1.5;
+
+}
+.under-button{
+    background-color: #272B2F;
+    border: 1px solid black;
+
+}
+.gamepic {
+    
+    vertical-align: middle;
+
+}
+p.descripe{
+    display: -webkit-box;/*صندوق للكلام*/
+  -webkit-line-clamp: 5; /* عدد الأسطر */
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;/*اتجاه الكتابه */
+ overflow: hidden;
+    font-size: 14px;
+    line-height: 2;
+}
+.fs-28{
+    font-size: 28px;
+}
+.fs-16{
+    font-size: 16px;
+}
+.b-1{
+    border: 1px solid #FFC107;
+}
+
+
+.loader-wrapper {
+    position: fixed;
+    top: 20%;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color:  #272B30; /* خلفية شفافة */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* عشان يكون فوق كل العناصر */
+  }
+  
+  .loader {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: inline-block;
+    border-top: 4px solid #FFF;
+    border-right: 4px solid transparent;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+    position: relative;
+  }
+  
+  .loader::after {
+    content: '';  
+    box-sizing: border-box;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border-left: 4px solid #FF3D00;
+    border-bottom: 4px solid transparent;
+    animation: rotation 0.5s linear infinite reverse;
+  }
+  
+  @keyframes rotation {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  .detailsgame-section {
+    background-color: #272B30;
+    z-index: 9999;
+    width: 100%;
+    height: 100%;
+  }
+  @media (max-width: 768px) {
+    body {
+      font-size: 14px;
+    }
+    .backgroundimg {
+        height: 20vh;   /* كانت أكبر وهنصغرها */
+        object-fit: cover;
+      }
+      span.game{
+        display: none;
+        
+      }
+    
+     
+  }

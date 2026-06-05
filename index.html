@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Game Reviews</title>
+        <link rel="icon" href="./images/logo_blue.webp" type="image/png">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+       
+      </head>
+<body>
+   
+   <!--start body of project-->
+   <!--start header-->
+   <section class="project container">
+   <header>
+    <picture>
+        <img src="images\wraper.png" alt="background" class="w-100 backgroundimg">
+    </picture>
+   </header>
+   <!--end header-->
+   <!--start navbar-->
+   <nav class="navbar navbar-expand-lg position-sticky top-0 z-3 navbar-dark mx-auto mynav">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="images\logo-sm.png" alt="logo" width="30" height="30" class="me-2" style="object-fit: cover;">
+        <span class="game fs-14 text-uppercase">Game Reviews</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto text-uppercase">
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="#">MMORPG</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Shooter</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Sailing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">permadeath</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">superhero</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link color" href="#">pixel</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!--div to display games-->
+  <div class="container details-container p-5 ">
+    <div class="row gy-4 ">
+      <div class="loader-wrapper" id="loader">
+        <div class="loader"></div>
+      </div>  
+    </div>
+  </div>
+  <!--end display-->
+   </section>
+   <!--to display details-->
+   <section  class="container-fluid detailsgame-section d-none position-fixed  top-0 start-0 end-0">
+    <div class="d-flex justify-content-around align-items-baseline  py-5">
+      <h2 class="text-white">Details Game</h2>
+      <button id="closeDetails"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div  class="detailsgame row g-4 justify-content-center py-5">
+    
+    </div>
+    
+</section>
+   <!--end navbar-->
+   <!--end body of project-->
+
+
+   <script src="java\bootstrap.bundle.min.js"></script>
+   <script src="java\ui.js"></script>
+  </body>
+   </html>
